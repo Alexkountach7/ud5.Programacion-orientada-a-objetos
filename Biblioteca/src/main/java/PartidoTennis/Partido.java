@@ -14,8 +14,10 @@ public class Partido {
     }
 
     public void insertarsets (int puntosj1, int puntosj2) {
+        int contador=0;
         Set set2 = new Set(puntosj1,puntosj2);
         listaset.add(set2);
+        contador++;
     }
 
 

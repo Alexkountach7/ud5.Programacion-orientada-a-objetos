@@ -34,4 +34,12 @@ public Set(int puntosj1, int puntosj2) {
     }
 
     }
+
+    @Override
+    public String toString() {
+        return "Set{" +
+                "puntosj1=" + puntosj1 +
+                ", puntosj2=" + puntosj2 +
+                '}';
+    }
 }
