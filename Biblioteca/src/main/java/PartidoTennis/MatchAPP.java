@@ -15,7 +15,7 @@ public class MatchAPP {
 
         System.out.println("partido creado entre "+jugador1.getNombre()+ " y "+jugador2.getNombre());
 
-        
+
 
     }
 
